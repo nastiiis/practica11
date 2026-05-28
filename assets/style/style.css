@@ -1,0 +1,330 @@
+@font-face {
+    font-family: 'Pobeda';
+    src: url('../fonts/pobeda-bold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Pobeda';
+    src: url('../fonts/pobeda-regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+:root {
+    --red: #c0001a;
+}
+
+body {
+    background-color: #fff;
+    color: #1a1a1a;
+    font-family: 'Georgia', serif;
+}
+
+.navbar {
+    background-color: #fff !important;
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar-brand {
+    color: #1a1a1a !important;
+    font-weight: 700;
+}
+
+.nav-link {
+    color: #333 !important;
+    letter-spacing: 0.04em;
+    transition: color 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--red) !important;
+}
+
+.banner {
+    position: relative;
+    height: 100vh;
+    min-height: 500px;
+    background: url('../media/banner-bg.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.banner .content {
+    position: relative;
+    z-index: 1;
+}
+
+.banner h1 {
+    font-family: 'Pobeda', 'Georgia', serif;
+    font-weight: 700;
+    font-size: clamp(3.5rem, 12vw, 8rem);
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    line-height: 1;
+    text-shadow: 2px 4px 16px rgba(0, 0, 0, 0.8);
+}
+
+.banner h2 {
+    font-family: 'Pobeda', 'Georgia', serif;
+    font-weight: 400;
+    font-size: clamp(1.4rem, 4vw, 2.5rem);
+    color: #e8e8e8;
+    letter-spacing: 0.35em;
+    margin-top: 0.5rem;
+}
+
+.select {
+    background-color: var(--red);
+    color: #fff;
+    padding: 0 4px;
+    border-radius: 2px;
+}
+
+.history {
+    background-color: #fff;
+    border-top: 4px solid var(--red);
+    border-bottom: 4px solid var(--red);
+}
+
+.history h2 {
+    color: #1a1a1a;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+#eventsCarousel {
+    max-height: 580px;
+    overflow: hidden;
+}
+
+#eventsCarousel .carousel-item img {
+    height: 580px;
+    object-fit: cover;
+    filter: grayscale(100%) brightness(0.5);
+}
+
+.carousel-caption {
+    bottom: 2.5rem;
+    left: 5%;
+    right: 40%;
+    text-align: left;
+}
+
+.carousel-date {
+    color: #fff;
+    font-family: 'Pobeda', 'Georgia', serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1;
+    text-shadow: 2px 2px 8px #000;
+    margin-bottom: 0.75rem;
+}
+
+.carousel-text {
+    background: rgba(0, 0, 0, 0.6);
+    color: #ddd;
+    font-size: 0.95rem;
+    padding: 0.6rem 1rem;
+    border-radius: 4px;
+    margin-bottom: 0.75rem;
+    max-width: 500px;
+}
+
+.carousel-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: #bbb;
+    margin-bottom: 0.2rem;
+}
+
+.carousel-title {
+    font-family: 'Pobeda', 'Georgia', serif;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    font-weight: 700;
+    color: #fff;
+    text-shadow: 2px 2px 10px #000;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    line-height: 1.1;
+}
+
+.hero {
+    background-color: #fff;
+    border-top: 4px solid var(--red);
+}
+
+.hero-photo {
+    width: 100%;
+    max-width: 280px;
+    border: 3px solid #ccc;
+    object-fit: cover;
+    aspect-ratio: 3 / 4;
+    background: #ddd;
+}
+
+.hero-name {
+    font-family: 'Pobeda', 'Georgia', serif;
+    color: var(--red) !important;
+    font-size: clamp(1.6rem, 4vw, 2.4rem) !important;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.hero-date {
+    display: inline-block;
+    background-color: var(--red);
+    color: #fff !important;
+    font-size: clamp(1rem, 2.5vw, 1.5rem) !important;
+    font-weight: 700;
+    padding: 0.15rem 0.9rem;
+    border-radius: 3px;
+    margin-bottom: 1rem;
+}
+
+.hero-city {
+    background-color: #f5f5f5;
+    border-top: 4px solid var(--red);
+}
+
+.hero-city .card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    color: #1a1a1a;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.hero-city .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.hero-city .card-img-top {
+    object-fit: cover;
+    filter: grayscale(100%) brightness(0.85);
+    transition: filter 0.4s ease;
+}
+
+.hero-city .card:hover .card-img-top {
+    filter: grayscale(0%) brightness(1);
+}
+
+.hero-city .card-title {
+    color: #1a1a1a;
+    font-weight: 700;
+}
+
+.hero-city .btn {
+    color: var(--red);
+    border: 1px solid var(--red);
+}
+
+.hero-city .btn:hover {
+    background-color: var(--red);
+    color: #fff;
+}
+
+.footer {
+    background-color: #f0f0f0;
+    border-top: 3px solid var(--red);
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.footer a {
+    color: var(--red);
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.hero-city-page {
+    background-color: #f5f5f5;
+    min-height: 100vh;
+}
+
+.page-banner {
+    position: relative;
+    padding: 3rem 0;
+    background: url('../media/banner-bg.jpg') center/cover no-repeat;
+    text-align: center;
+}
+
+.page-banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.page-banner .content {
+    position: relative;
+    z-index: 1;
+}
+
+.page-banner h1 {
+    font-family: 'Pobeda', 'Georgia', serif;
+    font-size: clamp(2rem, 6vw, 4rem);
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.page-banner .page-subtitle {
+    font-size: 1rem;
+    color: #ccc;
+    max-width: 600px;
+    margin: 0.5rem auto 0;
+}
+
+.hero-city-page .card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    color: #1a1a1a;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.hero-city-page .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.hero-city-page .card-img-top {
+    object-fit: cover;
+    filter: grayscale(100%) brightness(0.85);
+    transition: filter 0.4s ease;
+}
+
+.hero-city-page .card:hover .card-img-top {
+    filter: grayscale(0%) brightness(1);
+}
+
+.hero-city-page .card-title {
+    color: #1a1a1a;
+    font-weight: 700;
+}
+
+.hero-city-page .btn {
+    color: var(--red);
+    border: 1px solid var(--red);
+}
+
+.hero-city-page .btn:hover {
+    background-color: var(--red);
+    color: #fff;
+}
